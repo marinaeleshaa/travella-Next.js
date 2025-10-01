@@ -1,0 +1,584 @@
+{
+  "countries": [
+    {
+      "name": "France",
+      "img": "https://thattravelista.com/wp-content/uploads/2020/08/France-Paris-13-768x1024.jpg",
+      "description": "France is a beautiful country with rich culture and tourist attractions.",
+      "tourist_places": [
+        {
+          "name": "Eiffel Tower",
+          "city": "Paris",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg",
+          "description": "One of the most famous landmarks in Paris, symbol of France.",
+          "id": "2c7b3e29-405e-4f17-8c5f-88c003bd246a"
+        },
+        {
+          "name": "Louvre Museum",
+          "city": "Paris",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/Louvre_Museum_Wikimedia_Commons.jpg",
+          "description": "The world's largest art museum and a historic monument in Paris.",
+          "id": "3fea9ac5-3b2a-455e-948a-9b82ae3e97f4"
+        },
+        {
+          "name": "Palace of Versailles",
+          "city": "Versailles",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Versailles_Palace.jpg",
+          "description": "Former royal residence, known for its opulent architecture and gardens.",
+          "id": "d6472fb6-079d-406b-8aa1-4eb086e4a65d"
+        }
+      ],
+      "id": "ef3d792b-9c7f-4bc6-ac4a-271078844917"
+    },
+    {
+      "name": "Italy",
+      "img": "https://knightsbridge.ae/wp-content/uploads/2025/06/Italy-Golden-Visaw.png",
+      "description": "Italy is famous for its history, culture, cuisine, and art.",
+      "tourist_places": [
+        {
+          "name": "Colosseum",
+          "city": "Rome",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg",
+          "description": "An ancient amphitheatre in Rome, one of the New Seven Wonders of the World.",
+          "id": "5aa2697a-5799-4352-b87c-c0df3faf9cde"
+        },
+        {
+          "name": "Leaning Tower of Pisa",
+          "city": "Pisa",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Leaning_Tower_of_Pisa_2013.jpg",
+          "description": "World-famous leaning bell tower of the cathedral of Pisa.",
+          "id": "edcea93c-ee61-46e0-8f08-7f9d21382ca1"
+        },
+        {
+          "name": "Venice Canals",
+          "city": "Venice",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venice_canals_2017.jpg",
+          "description": "Iconic canals with gondolas, bridges, and Renaissance architecture.",
+          "id": "5de802b7-5bf6-415b-9768-95f1091301c3"
+        }
+      ],
+      "id": "f3b1ebc3-4be8-428b-962d-5dbbed8bc678"
+    },
+    {
+      "name": "Japan",
+      "img": "https://images.contentstack.io/v3/assets/blt06f605a34f1194ff/bltc1564bc44f66a900/675e1262cbd7d6bc5f15c6b0/japan-725347-Header_Mobile.jpg?fit=crop&disable=upscale&auto=webp&quality=60&crop=smart",
+      "description": "Japan blends tradition and modernity with unique cultural landmarks.",
+      "tourist_places": [
+        {
+          "name": "Mount Fuji",
+          "city": "Honshu",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Mount_Fuji_from_Lake_Kawaguchi.jpg",
+          "description": "Japan's tallest mountain and iconic cultural symbol.",
+          "id": "2b4f5ea9-5eee-44b7-860f-29f8b3771b56"
+        },
+        {
+          "name": "Tokyo Tower",
+          "city": "Tokyo",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tokyo_Tower_and_around_Skytree.jpg",
+          "description": "Observation tower inspired by the Eiffel Tower, located in Tokyo.",
+          "id": "708137a5-263d-46cf-ac4e-6a598be536a5"
+        },
+        {
+          "name": "Fushimi Inari Shrine",
+          "city": "Kyoto",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fushimi_Inari-taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+          "description": "Famous for its thousands of red torii gates leading into the forest.",
+          "id": "0245b499-f35e-4c7a-aaab-5183db2ab233"
+        }
+      ],
+      "id": "c4694883-7cbd-4a5f-9fa8-d7888e7dbf19"
+    },
+    {
+      "name": "Egypt",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kheops-Pyramid.jpg",
+      "description": "Egypt is known for its ancient civilization and monumental heritage.",
+      "tourist_places": [
+        {
+          "name": "Pyramids of Giza",
+          "city": "Giza",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kheops-Pyramid.jpg",
+          "description": "The only surviving Wonder of the Ancient World.",
+          "id": "09dac5ea-985f-41f6-a04a-a95b5d1f37e3"
+        },
+        {
+          "name": "Karnak Temple",
+          "city": "Luxor",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Karnak_Temple.jpg",
+          "description": "One of the largest temple complexes built in ancient Egypt.",
+          "id": "5c85c31f-33f4-47b1-b168-462bd23af9ed"
+        },
+        {
+          "name": "Abu Simbel Temples",
+          "city": "Aswan",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Abu_Simbel%2C_Ramesses_Temple%2C_Egypt.jpg",
+          "description": "Two massive rock temples built by Pharaoh Ramses II.",
+          "id": "76deaa17-ec64-4dc5-8532-9a61a0cdffc0"
+        }
+      ],
+      "id": "00cbe84e-bea7-4069-9c0a-d88bbf6d8d91"
+    },
+    {
+      "id": "768f7d66-e764-49f0-bb43-130f2db1eb25",
+      "name": "Spain",
+      "img": "https://imgproxy.natucate.com/wF8RACmH64YN4YV3BSgRXmhB7LtrW2eBW-xf6wRpJmQ/rs:fill/aHR0cHM6Ly93d3cubmF0dWNhdGUuY29tL21lZGlhL3BhZ2VzL3JlaXNlemllbGUvNDI4YTYzZWUtMmYzOS00YmFjLTgwY2UtNmY2N2Y4Yzc1NzJlL2MxNDJhZjc3MWUtMTY3OTQ4Njc1MC9zcGFuaWVuLWxhZW5kZXJpbmZvcm1hdGlvbmVuLXN0YWR0LW96ZWFuLXdhc3Nlci1uYXR1Y2F0ZS5qcGc",
+      "description": "Spain is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "5e9e299b-4340-4387-a719-0fff110941eb",
+          "name": "Sagrada Familia",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?SagradaFamilia",
+          "description": "One of the most famous landmarks in Spain."
+        },
+        {
+          "id": "e427ef2a-54ba-4efd-b441-dcd95dede1ac",
+          "name": "Park Güell",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?ParkGüell",
+          "description": "One of the most famous landmarks in Spain."
+        },
+        {
+          "id": "8e3c15ac-5c93-44a8-8b9b-383f946bee8e",
+          "name": "Alhambra",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Alhambra",
+          "description": "One of the most famous landmarks in Spain."
+        }
+      ]
+    },
+    {
+      "id": "38ac3334-087c-4b03-a3e2-90cb8fc70ca4",
+      "name": "Germany",
+      "img": "https://www.internationalcitizens.com/wp-content/uploads/2018/06/Berlin-Germany.jpg",
+      "description": "Germany is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "f2b63583-bfd0-49a9-8e52-1775b322120f",
+          "name": "Brandenburg Gate",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?BrandenburgGate",
+          "description": "One of the most famous landmarks in Germany."
+        },
+        {
+          "id": "c8eb79e6-e497-4aba-98a5-887b85b3c9b8",
+          "name": "Neuschwanstein Castle",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?NeuschwansteinCastle",
+          "description": "One of the most famous landmarks in Germany."
+        },
+        {
+          "id": "56caa89c-4aef-482e-ad97-7c7704e4100f",
+          "name": "Cologne Cathedral",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?CologneCathedral",
+          "description": "One of the most famous landmarks in Germany."
+        }
+      ]
+    },
+    {
+      "id": "0d5073aa-91d7-462e-b44e-54df8d98362e",
+      "name": "USA",
+      "img": "https://www.nationsencyclopedia.com/photos/united-states-of-america-1087.jpg",
+      "description": "USA is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "b8bc346f-2a76-40db-b9fd-fb26de69d6c8",
+          "name": "Statue of Liberty",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?StatueofLiberty",
+          "description": "One of the most famous landmarks in USA."
+        },
+        {
+          "id": "505c955f-13a2-4d13-83a0-aabf11664c9b",
+          "name": "Grand Canyon",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?GrandCanyon",
+          "description": "One of the most famous landmarks in USA."
+        },
+        {
+          "id": "89fca480-ca90-47b1-a6d1-14a45624b424",
+          "name": "Golden Gate Bridge",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?GoldenGateBridge",
+          "description": "One of the most famous landmarks in USA."
+        }
+      ]
+    },
+    {
+      "id": "ccb29f27-8bfa-44ab-8156-e1f518c59a3d",
+      "name": "China",
+      "img": "https://img.static-kl.com/images/media/5613C7AF-06BB-48EC-845B931C495BDA70",
+      "description": "China is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "f7005e65-0ee6-4cd4-8c94-6928f85492c2",
+          "name": "Great Wall",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?GreatWall",
+          "description": "One of the most famous landmarks in China."
+        },
+        {
+          "id": "e7f7286f-b6d0-4c9d-b684-0ca8330ec1f3",
+          "name": "Forbidden City",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?ForbiddenCity",
+          "description": "One of the most famous landmarks in China."
+        },
+        {
+          "id": "57a21bc6-09de-4cb9-a9b1-fee39b45effe",
+          "name": "Terracotta Army",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?TerracottaArmy",
+          "description": "One of the most famous landmarks in China."
+        }
+      ]
+    },
+    {
+      "id": "09ef8d48-72fa-4510-bb06-f032a3efbf67",
+      "name": "Brazil",
+      "img": "https://ifmst.org/wp-content/uploads/2025/02/KJ.jpg",
+      "description": "Brazil is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "6ff75c6d-6d81-45af-aa12-20bd501e2b83",
+          "name": "Christ the Redeemer",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?ChristtheRedeemer",
+          "description": "One of the most famous landmarks in Brazil."
+        },
+        {
+          "id": "70747462-7a17-4acd-93f2-74ec9e7a5ced",
+          "name": "Sugarloaf Mountain",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?SugarloafMountain",
+          "description": "One of the most famous landmarks in Brazil."
+        },
+        {
+          "id": "0e285c0f-391f-4511-b149-1e071bfd8298",
+          "name": "Iguazu Falls",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?IguazuFalls",
+          "description": "One of the most famous landmarks in Brazil."
+        }
+      ]
+    },
+    {
+      "id": "f62868a5-0833-4d49-a150-4e7998d4b0b2",
+      "name": "India",
+      "img": "https://cdn-ijnhp.nitrocdn.com/pywIAllcUPgoWDXtkiXtBgvTOSromKIg/assets/images/optimized/rev-5794eaa/www.jaypeehotels.com/blog/wp-content/uploads/2025/04/Top-10-Richest-Cities-in-India-March-2025-2-scaled.jpg",
+      "description": "India is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "e69856f1-cae0-41ef-86d9-c71e77355959",
+          "name": "Taj Mahal",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?TajMahal",
+          "description": "One of the most famous landmarks in India."
+        },
+        {
+          "id": "b6298959-0a2b-4f6c-95e3-8f10ac5b9369",
+          "name": "Jaipur City Palace",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?JaipurCityPalace",
+          "description": "One of the most famous landmarks in India."
+        },
+        {
+          "id": "677ebead-9ffb-437a-8d58-558949993112",
+          "name": "Varanasi Ghats",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?VaranasiGhats",
+          "description": "One of the most famous landmarks in India."
+        }
+      ]
+    },
+    {
+      "id": "4c556020-706d-4efe-b629-53a47c42dab5",
+      "name": "UK",
+      "img": "https://www.focus-info.org/wp-content/uploads/2022/07/london-blog-1.jpg",
+      "description": "UK is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "d54f1d7a-302b-422b-9d82-6a759062c757",
+          "name": "Big Ben",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?BigBen",
+          "description": "One of the most famous landmarks in UK."
+        },
+        {
+          "id": "7fabee22-e5cb-4429-be97-43692a822487",
+          "name": "Tower of London",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?TowerofLondon",
+          "description": "One of the most famous landmarks in UK."
+        },
+        {
+          "id": "1a56b57d-fe7c-47a0-8e90-e5a2e018d0af",
+          "name": "Stonehenge",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Stonehenge",
+          "description": "One of the most famous landmarks in UK."
+        }
+      ]
+    },
+    {
+      "id": "992c908c-62ce-49c4-b59f-a950b487578b",
+      "name": "Turkey",
+      "img": "https://media.worldnomads.com/Explore/middle-east/hagia-sophia-church-istanbul-turkey-gettyimages-skaman306.jpg",
+      "description": "Turkey is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "50f042e6-8ab3-4fee-9877-6caae467874b",
+          "name": "Hagia Sophia",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?HagiaSophia",
+          "description": "One of the most famous landmarks in Turkey."
+        },
+        {
+          "id": "ef780cb5-8a2b-48bd-b2b8-010db0958c09",
+          "name": "Cappadocia",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Cappadocia",
+          "description": "One of the most famous landmarks in Turkey."
+        },
+        {
+          "id": "cb132892-033f-4d9c-8899-78c800f6912b",
+          "name": "Pamukkale",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Pamukkale",
+          "description": "One of the most famous landmarks in Turkey."
+        }
+      ]
+    },
+    {
+      "id": "d2b07aaf-0c5d-4ffb-af77-b95367598fef",
+      "name": "Mexico",
+      "img": "https://i.natgeofe.com/n/6c02ad5a-977b-4f12-b9c0-02ffb0736e07/metropolitan-cathedral-zocalo-mexico-city.JPG",
+      "description": "Mexico is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "6b688bb2-ede1-40d3-889c-b0a5cc13fc81",
+          "name": "Chichen Itza",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?ChichenItza",
+          "description": "One of the most famous landmarks in Mexico."
+        },
+        {
+          "id": "eec5c477-5ea9-4b27-bb6e-3cd41bfd5470",
+          "name": "Teotihuacan",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Teotihuacan",
+          "description": "One of the most famous landmarks in Mexico."
+        },
+        {
+          "id": "1c5b2164-7063-4af8-9668-b3eca3e565f0",
+          "name": "Cancun Beaches",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?CancunBeaches",
+          "description": "One of the most famous landmarks in Mexico."
+        }
+      ]
+    },
+    {
+      "id": "83d81e0c-262a-4344-a2c7-1daa00924d3e",
+      "name": "Russia",
+      "img": "https://i.natgeofe.com/k/415419c5-3768-4c8f-8697-f90de7a6075b/russia-st-basils_16x9.jpg?w=1200",
+      "description": "Russia is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "0ab3f2aa-2585-4426-bb73-c05b271aff9b",
+          "name": "Red Square",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?RedSquare",
+          "description": "One of the most famous landmarks in Russia."
+        },
+        {
+          "id": "94cd0bab-b0f5-433c-90ab-aa8ef37d3d82",
+          "name": "Hermitage Museum",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?HermitageMuseum",
+          "description": "One of the most famous landmarks in Russia."
+        },
+        {
+          "id": "9423b3b4-6ad0-42e6-b366-e0149c9b2224",
+          "name": "Lake Baikal",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?LakeBaikal",
+          "description": "One of the most famous landmarks in Russia."
+        }
+      ]
+    },
+    {
+      "id": "590d3445-74a1-4014-b55f-b80ec7addc2f",
+      "name": "Australia",
+      "img": "https://www.metlink.org/wp-content/uploads/2020/11/aus-sydney-opera-house.jpg",
+      "description": "Australia is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "1e6a0095-77e8-4c62-b09d-29f7473ce1b6",
+          "name": "Sydney Opera House",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?SydneyOperaHouse",
+          "description": "One of the most famous landmarks in Australia."
+        },
+        {
+          "id": "e039ea1e-367a-43e6-a81a-25387d77997d",
+          "name": "Great Barrier Reef",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?GreatBarrierReef",
+          "description": "One of the most famous landmarks in Australia."
+        },
+        {
+          "id": "af32ea54-2cc3-4c38-956b-3f082e27132c",
+          "name": "Uluru",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Uluru",
+          "description": "One of the most famous landmarks in Australia."
+        }
+      ]
+    },
+    {
+      "id": "390aa3b2-3c3e-45b6-a785-f7a0cbf84811",
+      "name": "Canada",
+      "img": "https://ilacinternationalcollege.com/wp-content/uploads/2024/06/Featured-image.jpg",
+      "description": "Canada is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "561c1dd8-d204-4d2d-944b-753f28acc662",
+          "name": "Niagara Falls",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?NiagaraFalls",
+          "description": "One of the most famous landmarks in Canada."
+        },
+        {
+          "id": "ac09273a-9268-4c92-8734-6318cd3a8b18",
+          "name": "Banff National Park",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?BanffNationalPark",
+          "description": "One of the most famous landmarks in Canada."
+        },
+        {
+          "id": "11172db5-b8ef-4ab1-b7df-35fb8bc75117",
+          "name": "CN Tower",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?CNTower",
+          "description": "One of the most famous landmarks in Canada."
+        }
+      ]
+    },
+    {
+      "id": "7082ba43-d58e-42f6-8b4b-308379d1d46e",
+      "name": "Thailand",
+      "img": "https://internationalliving.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fwv75stsetqy3%2FDaKdXY2tkQGWeVQiCbSx7%2Fac01166282697e4e0cafb99180d35cd1%2FThailand_Featured.jpg%3Fq%3D60%26fit%3Dfill%26fm%3Dwebp&w=3840&q=60",
+      "description": "Thailand is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "4ad0ac8d-cfbc-4783-bae9-0cb509ed14ca",
+          "name": "Grand Palace",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?GrandPalace",
+          "description": "One of the most famous landmarks in Thailand."
+        },
+        {
+          "id": "e935b4ca-9202-497a-b82b-c120086e127e",
+          "name": "Phi Phi Islands",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?PhiPhiIslands",
+          "description": "One of the most famous landmarks in Thailand."
+        },
+        {
+          "id": "7b775472-0f91-408c-b9b6-15287867506f",
+          "name": "Chiang Mai Temples",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?ChiangMaiTemples",
+          "description": "One of the most famous landmarks in Thailand."
+        }
+      ]
+    },
+    {
+      "id": "36208070-4d95-4c32-9257-d21015474a89",
+      "name": "Greece",
+      "img": "https://lp-cms-production.imgix.net/2021-08/shutterstockRF_1541944991.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop",
+      "description": "Greece is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "f0d2aed1-755f-4da5-91c5-c01d063ed30f",
+          "name": "Acropolis of Athens",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?AcropolisofAthens",
+          "description": "One of the most famous landmarks in Greece."
+        },
+        {
+          "id": "fdc2a676-1528-4725-9c3a-71a082f0064f",
+          "name": "Santorini",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Santorini",
+          "description": "One of the most famous landmarks in Greece."
+        },
+        {
+          "id": "d782fa52-d042-4047-a0d4-e626eef75578",
+          "name": "Delphi",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?Delphi",
+          "description": "One of the most famous landmarks in Greece."
+        }
+      ]
+    },
+    {
+      "id": "a3f6652a-a09e-4943-b075-c6af1d880c98",
+      "name": "UAE",
+      "img": "https://vietnamembassy-uae.org/wp-content/uploads/2019/06/Seven-Emirates-Of-The-United-Arab-Emirates-1000x641.jpg",
+      "description": "UAE is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "2411651e-31de-4c33-8202-f135234040b9",
+          "name": "Burj Khalifa",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?BurjKhalifa",
+          "description": "One of the most famous landmarks in UAE."
+        },
+        {
+          "id": "85dff0c5-0f89-45e2-97db-51966f05e7a4",
+          "name": "Palm Jumeirah",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?PalmJumeirah",
+          "description": "One of the most famous landmarks in UAE."
+        },
+        {
+          "id": "1d8afbf9-bfbe-42bd-b288-41e0d9f89ce4",
+          "name": "Sheikh Zayed Mosque",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?SheikhZayedMosque",
+          "description": "One of the most famous landmarks in UAE."
+        }
+      ]
+    },
+    {
+      "id": "eea405c9-8aba-47b0-8630-62e9798d2ee9",
+      "name": "South Africa",
+      "img": "https://i.assetzen.net/i/BIFSoTMHqSHf/w:1200/h:808/q:70.jpg",
+      "description": "South Africa is a famous travel destination with diverse attractions.",
+      "tourist_places": [
+        {
+          "id": "773306f5-60e8-4513-bd71-ec2bf0ebde54",
+          "name": "Table Mountain",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?TableMountain",
+          "description": "One of the most famous landmarks in South Africa."
+        },
+        {
+          "id": "03f5cb99-0133-4e58-8dfa-451de2127b3d",
+          "name": "Kruger National Park",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?KrugerNationalPark",
+          "description": "One of the most famous landmarks in South Africa."
+        },
+        {
+          "id": "0f7e2ad8-f7f8-4647-bd3c-1559dfe201e9",
+          "name": "Cape of Good Hope",
+          "city": "Various",
+          "img": "https://source.unsplash.com/featured/?CapeofGoodHope",
+          "description": "One of the most famous landmarks in South Africa."
+        }
+      ]
+    }
+  ]
+}
